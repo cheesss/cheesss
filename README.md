@@ -1,26 +1,26 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Hyeonjun Cho — Robot Learning, Recovery, and Vision-Language Planning">
+  <img src="./assets/profile-header.svg" width="100%" alt="Cho Hyun Joon — Robotics and Perception">
 </p>
 
 <p align="center">
-  <strong>Undergraduate Researcher in Robot Learning · Sungkyunkwan University</strong>
+  <strong>Research Intern · Robot Intelligence Lab (RILAB), Korea University</strong>
 </p>
 
 <p align="center">
   <a href="https://cheesss.github.io/"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://cheesss.github.io/cv/Hyeonjun_Cho_Academic_CV_20260805.pdf">Academic CV</a>
+  <a href="https://cheesss.github.io/cv/Cho_Hyun_Joon_CV.pdf">Academic CV</a>
   &nbsp;·&nbsp;
   <a href="mailto:chohjender@g.skku.edu">Email</a>
 </p>
 
-I study how learning-based robot manipulation can remain useful when safety interventions or unseen states push a policy outside its training distribution. My work connects **imitation learning**, **recovery and safety**, **vision-language planning**, and **real-robot evaluation**.
+I’m **Cho Hyun Joon**, an undergraduate studying mechanical engineering and physics at Sungkyunkwan University. Since September 2026, I’ve been a research intern at Korea University’s [Robot Intelligence Lab](https://sites.google.com/view/sungjoon-choi/home), working with Prof. Sungjoon Choi.
 
-## Research direction
+## Current research
 
-| Recovery under distribution shift | Grounded planning | Real-robot systems |
-| --- | --- | --- |
-| Policy bridges and intervention-aware recovery for OOD states | Language, visual grounding, memory, and motion constraints | Evaluation and deployment on the RB10 manipulator |
+**How can a robot tell what’s hidden from its camera?** I study how robots combine RGB-D observations and fingertip contacts to reconstruct unfamiliar objects. I use superquadrics to estimate shape and pose, then investigate which touch or viewpoint can best resolve uncertainty about the unseen surface.
+
+[Explore the interactive illustration and research approach →](https://cheesss.github.io/#mug-demo)
 
 ## Selected research
 
@@ -51,9 +51,5 @@ Implemented structured waypoint generation, collision-aware validation, simulati
 ## Toolkit
 
 **Learning** — Python · PyTorch · Diffusion Policy · Vision-Language Models<br>
-**Robotics** — ROS 2 · PyBullet · RB10<br>
+**Robotics** — ROS 2 · MuJoCo · PyBullet · RB10 · RGB-D sensing<br>
 **Research workflow** — Reproducible evaluation · Evidence-aware documentation · Scientific visualization
-
-## Now
-
-> Preparing a recovery-aware LPB manuscript and exploring graduate research opportunities in robot learning and Physical AI.
