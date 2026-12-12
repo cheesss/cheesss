@@ -20,7 +20,7 @@ I’m **Cho Hyun Joon**, an undergraduate studying mechanical engineering and ph
 
 **How can a robot tell what’s hidden from its camera?** I study how robots combine RGB-D observations and fingertip contacts to reconstruct unfamiliar objects. I use superquadrics to estimate shape and pose, then investigate which touch or viewpoint can best resolve uncertainty about the unseen surface.
 
-[Explore the interactive illustration and research approach →](https://cheesss.github.io/#mug-demo)
+[Visuo-tactile object shape and pose estimation →](https://cheesss.github.io/research/#sq)
 
 ## Selected research
 
